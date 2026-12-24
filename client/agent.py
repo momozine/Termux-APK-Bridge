@@ -9,7 +9,7 @@ from pathlib import Path
 
 TASK_URL = "https://raw.githubusercontent.com/momozine/Termux-APK-Bridge/main/task.json"
 POLL_SECONDS = 20
-ALLOWED = {"pwd", "ls", "head", "tail", "cat", "grep", "sed", "find", "file", "du", "stat", "wc"}
+ALLOWED = {"pwd", "ls", "head", "tail", "file", "du", "stat", "wc"}
 LAST_ID = None
 
 def fetch_task():
