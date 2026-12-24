@@ -1,5 +1,5 @@
 {
-  "id": "inspect-g7-20261224-02",
-  "command": "head -n 200 storage/downloads/Yumi_Decoded/smali/g7.smali",
-  "note": "قراءة أول 200 سطر من g7.smali للتحليل"
+  "id": "inspect-g7-rest-20261224-03",
+  "command": "tail -n +80 storage/downloads/Yumi_Decoded/smali/g7.smali",
+  "note": "قراءة بقية g7.smali من السطر 80 حتى نهاية الملف"
 }
