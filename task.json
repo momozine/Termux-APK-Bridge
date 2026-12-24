@@ -1,5 +1,5 @@
 {
-  "id": "initial",
-  "command": "pwd",
-  "note": "اختبار الاتصال (أمر قراءة فقط)"
+  "id": "inspect-g7-20261224-01",
+  "command": "head -n 200 storage/downloads/Yumi_Decoded/smali/g7.smali",
+  "note": "قراءة أول 200 سطر من g7.smali للتحليل"
 }
